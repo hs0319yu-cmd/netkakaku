@@ -22,7 +22,7 @@
 <section class="panel"><div class="tablewrap"><table><thead><tr><th>共通ID</th><th>商品名</th><th>仕入値</th><th>前回仕入値</th><th>仕入経費率</th><th>Yahoo!送料</th><th>Yahoo!梱包費</th><th>その他経費</th><th>Yahoo!手数料率</th><th>目標利益率</th><th>計算方式</th><th>手動価格</th><th>現在Yahoo!価格</th><th>計算価格</th><th>Yahoo!商品コード（カンマ区切り）</th><th>初回確認</th><th>状態</th></tr></thead><tbody id="rows"><tr><td colspan="17">ログインしてください</td></tr></tbody></table></div><p class="foot">価格計算：仕入値×（1＋仕入経費率）＋Yahoo!送料＋梱包費＋その他経費を、Yahoo!手数料率と目標利益率を差し引いた率で割り戻します。仕入値が上がり、計算価格が現在Yahoo!価格を上回る商品だけCSVに出力します。同じYahoo!コードに異なる価格候補がある場合は誤更新防止のため出力を停止します。</p></section>
 </main>
 <script>
-const API='https://script.google.com/macros/s/AKfycbxIBqXqVy03xdhrS-BM0Nzo8AZ3fqbDQ0MqYy1wGeyGgi6Qi8sLwYuENu0j926_WtRmCg/exec';
+const API='https://script.google.com/macros/s/AKfycbz6Ccn2D1F7NP-v5KgqiWTMR5TerbrP1FTciD9zwQjuHu8bu05h6NKfsgWPetwNelKCFQ/exec';
 let token=localStorage.getItem('inventoryAppSessionToken')||'',products=[];
 const $=id=>document.getElementById(id);
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
